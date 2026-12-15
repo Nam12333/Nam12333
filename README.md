@@ -136,18 +136,6 @@ Your phone becomes a wireless dongle: plug in a console controller, and your PC 
 </tr>
 </table>
 
-## 🕒 Recently pushed
-
-<!-- RECENT:START -->
-| Repository | What it is | ⭐ | Last push |
-|---|---|:-:|---|
-| [**AI-Plotting**](https://github.com/Nam12333/AI-Plotting) | – | 0 | 2026-12-14 |
-| [**urban_mobility_forecasting**](https://github.com/Nam12333/urban_mobility_forecasting) | Cheap tickets, fewer bikes? Weather-adjusted counterfactual forecasting of cycling in Munich around the 9-E… | 2 | 2026-11-30 |
-| [**phone-controller-bridge**](https://github.com/Nam12333/phone-controller-bridge) | – | 1 | 2026-11-30 |
-| [**worktime-wearos**](https://github.com/Nam12333/worktime-wearos) | Time tracker for working students: phone only or phone + Wear OS watch with tile. Daily/weekly limits, brea… | 1 | 2026-11-30 |
-| [**fairsharer1**](https://github.com/Nam12333/fairsharer1) | – | 0 | 2026-01-16 |
-<!-- RECENT:END -->
-
 ## 📊 Languages
 
 <picture>
@@ -175,5 +163,5 @@ Your phone becomes a wireless dongle: plug in a console controller, and your PC 
 
 <p align="center">
   <sub>Always happy to talk about data, forecasting and things that blink, buzz or draw.<br>
-  Languages, recent repos and the snake are refreshed every day by GitHub Actions.</sub>
+  Languages and the snake are refreshed every day by GitHub Actions.</sub>
 </p>

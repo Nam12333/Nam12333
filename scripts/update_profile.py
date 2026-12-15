@@ -1,4 +1,4 @@
-"""Builds the animated assets of the profile README and refreshes its live sections.
+"""Builds the animated assets of the profile README.
 
 Runs daily in GitHub Actions (.github/workflows/profile.yml) and can be run locally:
     python scripts/update_profile.py
@@ -6,13 +6,11 @@ Runs daily in GitHub Actions (.github/workflows/profile.yml) and can be run loca
 Writes:
     assets/header-dark.svg, assets/header-light.svg       animated header
     assets/languages-dark.svg, assets/languages-light.svg  language bar of all own public repos
-    README.md                                              section between the RECENT markers
 Only the standard library is used.
 """
 
 import json
 import os
-import re
 import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -20,7 +18,6 @@ from xml.sax.saxutils import escape
 USER = "Nam12333"
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-README = ROOT / "README.md"
 FONT = "'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif"
 
 TAGLINES = [
@@ -193,25 +190,6 @@ def language_shares(repos, top=7):
     return shares
 
 
-# ---------------------------------------------------------------- recent repos
-
-def recent_section(repos, count=5):
-    lines = ["| Repository | What it is | ⭐ | Last push |", "|---|---|:-:|---|"]
-    for repo in repos[:count]:
-        description = (repo["description"] or "–").replace("|", "/")
-        if len(description) > 110:
-            description = description[:107].rstrip() + "…"
-        lines.append(
-            f"| [**{repo['name']}**]({repo['html_url']}) | {description} | "
-            f"{repo['stargazers_count']} | {repo['pushed_at'][:10]} |")
-    return "\n".join(lines)
-
-
-def replace_section(text, marker, content):
-    pattern = re.compile(rf"(<!-- {marker}:START -->).*?(<!-- {marker}:END -->)", re.S)
-    return pattern.sub(lambda m: m.group(1) + "\n" + content + "\n" + m.group(2), text)
-
-
 def main():
     ASSETS.mkdir(exist_ok=True)
     repos = own_repos()
@@ -219,8 +197,6 @@ def main():
     for theme in THEMES:
         (ASSETS / f"header-{theme}.svg").write_text(header_svg(theme), encoding="utf-8", newline="\n")
         (ASSETS / f"languages-{theme}.svg").write_text(languages_svg(theme, shares), encoding="utf-8", newline="\n")
-    text = README.read_text(encoding="utf-8")
-    README.write_text(replace_section(text, "RECENT", recent_section(repos)), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
