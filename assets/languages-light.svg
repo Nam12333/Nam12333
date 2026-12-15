@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172" role="img" aria-labelledby="title">
+  <title id="title">Languages across my public repositories</title>
+  <style>
+    .head { font: 700 18px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif; fill: #1f2328; }
+    .sub { font: 400 13px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif; fill: #59636e; }
+    .lang { font: 600 14px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif; fill: #1f2328; }
+    .pct { font: 400 14px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif; fill: #59636e; }
+    .seg { transform-box: fill-box; transform-origin: left; animation: grow .7s ease-out backwards; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    .item { animation: fade .5s ease-out backwards; }
+    @keyframes fade { from { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .seg, .item { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="898" height="170" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <text class="head" x="32" y="40">Languages</text>
+  <text class="sub" x="868" y="40" text-anchor="end">across my own public repositories, updated daily</text>
+  <clipPath id="round"><rect x="32" y="62" width="836" height="14" rx="7"/></clipPath>
+  <rect x="32" y="62" width="836" height="14" rx="7" fill="#eaeef2"/>
+  <g clip-path="url(#round)">
+    <rect class="seg" x="32.0" y="62" width="777.8" height="14" fill="#3572A5" style="animation-delay:0.00s"/>
+    <rect class="seg" x="809.8" y="62" width="24.5" height="14" fill="#f1e05a" style="animation-delay:0.15s"/>
+    <rect class="seg" x="834.3" y="62" width="15.3" height="14" fill="#A97BFF" style="animation-delay:0.30s"/>
+    <rect class="seg" x="849.6" y="62" width="6.4" height="14" fill="#b07219" style="animation-delay:0.45s"/>
+    <rect class="seg" x="856.0" y="62" width="5.9" height="14" fill="#e34c26" style="animation-delay:0.60s"/>
+    <rect class="seg" x="862.0" y="62" width="2.9" height="14" fill="#663399" style="animation-delay:0.75s"/>
+    <rect class="seg" x="864.8" y="62" width="2.0" height="14" fill="#012456" style="animation-delay:0.90s"/>
+    <rect class="seg" x="866.9" y="62" width="1.1" height="14" fill="#59636e" style="animation-delay:1.05s"/>
+  </g>
+  <g class="item" style="animation-delay:0.60s"><circle cx="38" cy="107" r="6" fill="#3572A5"/><text class="lang" x="52" y="112">Python</text><text class="pct" x="222" y="112" text-anchor="end">93.0 %</text></g>
+  <g class="item" style="animation-delay:0.70s"><circle cx="250" cy="107" r="6" fill="#f1e05a"/><text class="lang" x="264" y="112">JavaScript</text><text class="pct" x="434" y="112" text-anchor="end">2.9 %</text></g>
+  <g class="item" style="animation-delay:0.80s"><circle cx="462" cy="107" r="6" fill="#A97BFF"/><text class="lang" x="476" y="112">Kotlin</text><text class="pct" x="646" y="112" text-anchor="end">1.8 %</text></g>
+  <g class="item" style="animation-delay:0.90s"><circle cx="674" cy="107" r="6" fill="#b07219"/><text class="lang" x="688" y="112">Java</text><text class="pct" x="858" y="112" text-anchor="end">0.8 %</text></g>
+  <g class="item" style="animation-delay:1.00s"><circle cx="38" cy="137" r="6" fill="#e34c26"/><text class="lang" x="52" y="142">HTML</text><text class="pct" x="222" y="142" text-anchor="end">0.7 %</text></g>
+  <g class="item" style="animation-delay:1.10s"><circle cx="250" cy="137" r="6" fill="#663399"/><text class="lang" x="264" y="142">CSS</text><text class="pct" x="434" y="142" text-anchor="end">0.3 %</text></g>
+  <g class="item" style="animation-delay:1.20s"><circle cx="462" cy="137" r="6" fill="#012456"/><text class="lang" x="476" y="142">PowerShell</text><text class="pct" x="646" y="142" text-anchor="end">0.2 %</text></g>
+  <g class="item" style="animation-delay:1.30s"><circle cx="674" cy="137" r="6" fill="#59636e"/><text class="lang" x="688" y="142">Other</text><text class="pct" x="858" y="142" text-anchor="end">0.1 %</text></g>
+</svg>
