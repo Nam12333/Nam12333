@@ -150,14 +150,11 @@ Your phone becomes a wireless dongle: plug in a console controller, and your PC 
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Nam12333/Nam12333/output/github-snake.svg" width="100%">
 </picture>
 
-<details>
-<summary><b>🎓 Coursework</b></summary>
-<br>
+## 🎓 Coursework
 
 - [**zdd_casino_2025**](https://github.com/Nam12333/zdd_casino_2025): writing better code, one casino game at a time
 - [**dailiza-bot-2025**](https://github.com/Nam12333/dailiza-bot-2025): a German-speaking, regex-based chatbot inspired by ELIZA
 - [**fairsharer1**](https://github.com/Nam12333/fairsharer1): practice project for repositories, unit tests and continuous integration
-</details>
 
 ---
 
